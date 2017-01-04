@@ -14,3 +14,16 @@ The reason that it is called NPL language service is that it is developed for us
  Changes
 2014.2.5 supporting visual studio 2010/2012/2013
 2011.11.26 page down fixed
+
+ TODO:   
+1. format document    
+2. fit func expression(ignore syntax error when defining func expression)    
+3. CommandDoc.lua move docgen from paracraft package to NPLLanguage service(no xml file in project solution)       
+4. generate markdown from code lib, note: doxgen(c language), github pages   
+5. http npl debugger, watch table, mouse over    
+6. vs code debugger extension    
+
+note:   
+1. LanguageService.cs
+2. lexer.cs(compare with Microsoft extension)    
+3. rename service(optional feature)    
