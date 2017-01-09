@@ -27,3 +27,6 @@ note:
 1. LanguageService.cs
 2. lexer.cs(compare with Microsoft extension)    
 3. rename service(optional feature)    
+
+FIXME:    
+1. Outliner does not work for .npl
