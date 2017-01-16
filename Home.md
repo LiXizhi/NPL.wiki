@@ -15,8 +15,16 @@ The reason that it is called NPL language service is that it is developed for us
 2014.2.5 supporting visual studio 2010/2012/2013
 2011.11.26 page down fixed
 
+### Format
+There are a few rules obeyed for formatting:    
+rule 1: insert space before and after binary operator if there not any     
+rule 2: insert space after comma, semicolon if there not any     
+rule 3: indentation increase inside block     
+rule 4: multiple spaces replaced by a single space      
+rule 5: no spaces after left parentheses("(") and before right parentheses(")")     
+
  TODO:   
-1. format document    
+1. format document(done)    
 2. fit func expression(ignore syntax error when defining func expression)    
 3. CommandDoc.lua move docgen from paracraft package to NPLLanguage service(no xml file in project solution)       
 4. generate markdown from code lib, note: doxgen(c language), github pages   
