@@ -32,8 +32,7 @@ rule 5: no spaces after left parentheses("(") and before right parentheses(")")
 6. vs code debugger extension    
 
 ##TODO List from Teacher Cao:
-1. Provide NPL template option when creating new project, and provide some templates like Console    
-Application, 3D Application, Web Application    
+1. Provide NPL template option when creating new project, and provide some templates like Console Application, 3D Application, Web Application    
 2. Package Management file: package.json(reference npm)     
 3. Package Management tool: nplm. Provide commands like init, install, login, publish(reference npm)     
 4. Save all file as UTF8(without signature)   
