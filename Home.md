@@ -26,7 +26,7 @@ rule 5: no spaces after left parentheses("(") and before right parentheses(")")
 ##TODO:   
 1. format document(**Done**)    
 2. fit func expression(ignore syntax error when defining func expression)(**Done**)    
-3. CommandDoc.lua move docgen from paracraft package to NPLLanguage service(no xml file in project solution)       
+3. CommandDoc.lua move docgen from paracraft package to NPLLanguage service(no xml file in project solution)(**Almost Done, some details need to be considered**)       
 4. generate markdown from code lib, note: doxgen(c language), github pages   
 5. http npl debugger, watch table, mouse over    
 6. vs code debugger extension    
